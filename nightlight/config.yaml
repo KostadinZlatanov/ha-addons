@@ -1,5 +1,5 @@
 name: "Nightlight Baby Sleep Monitor"
-version: "0.1.0"
+version: "0.1.1"
 slug: "nightlight"
 description: "Fully local, camera-based baby sleep monitor (adnanakil/nightlight) with Ingress UI and MQTT."
 url: "https://github.com/adnanakil/nightlight"
